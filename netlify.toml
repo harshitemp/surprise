@@ -1,0 +1,6 @@
+[build]
+  command = "pnpm exec next build"
+  publish = ".next"
+
+[[plugins]]
+  package = "@netlify/next"
